@@ -1,0 +1,23 @@
+:root {
+    /* colors */
+    --color-primary: #506283;
+    --color-secondary: #D6C37F;
+    --color-utility: #582627;
+    --color-section-bg: #262858;
+    
+    --color-text: #020202;
+    --color-bg: #FFFAF0;
+
+    /* fonts */
+    --font-header: 	Monaco, monospace;
+    --font-main: Arial, Helvetica, sans-serif;
+
+    /* sizes */
+    --content-size: 1200px;
+    --header-height: 138px;
+    --nav-height: 41.5px;
+}
+
+@media (width > 520px) { 
+    :root { --header-height: 133px; }
+}
